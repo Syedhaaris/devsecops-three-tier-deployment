@@ -1,8 +1,3 @@
-[DevSecOps-Project.md](https://github.com/user-attachments/files/37063884/DevSecOps-Project.md)
-I have organized your complete DevSecOps practical into a step-by-step revision document. I have retained your commands, configurations, Jenkins pipeline scripts, credentials, folder names, deployment sequence, verification commands, and cleanup steps.
-
-I have also filled in the three missing security-group configurations you asked about and added important explanations so you can repeat the project independently.
-
 # **DevSecOps Three-Tier Application Deployment**
 
 Complete practical documentation · AWS EC2 · Jenkins · SonarQube · Docker · Trivy · OWASP · Kubernetes · kOps
